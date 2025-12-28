@@ -1,0 +1,106 @@
+adjective
+noun
+adjective
+noun
+verb
+verb
+verb
+verb
+COULD NOT FIND PART OF SPEECH
+adjective
+adjective
+verb
+noun
+verb
+verb
+noun
+verb
+noun
+verb
+noun
+verb
+adverb
+noun
+noun
+noun
+
+
+Judgmental; tending to reduce a thing to a simple evaluation.
+One who makes maps or charts.
+Discomfited; overthrown.
+The mental, emotional, and behavioral characteristics pertaining to a specified person, group, or activity.
+To presage, betoken.
+To move about with a flapping motion, as of wings; to flutter.
+To define a one-to-one function from (one set) to another so that certain properties of the domain are preserved when considering the image as a subset of the codomain.
+To establish the provenance of something
+COULD NOT FIND DEFINITION
+Relegated; exiled.
+Cautious, suspicious, wary, hesitant, or nervous about something; having reservations or concerns.
+To come off something.
+An abundance or plentiful supply.
+To extend; to protrude.
+To indent; to make hollows, notches, or wrinkles in; to furrow.
+Continuous study at higher education institutions; scholarship.
+To remove traces of yeast from sparkling wine by the méthode champenoise.
+(aesthetics) The traits in a work of art which express the ideal or typic character, as influenced by the ethos (character or fundamental values) of a people, rather than realistic or emotional situations or individual character in a narrow sense; opposed to pathos.
+To drink or imbibe with vigour or relish; to drink copiously; to swallow in large draughts.
+A beverage, especially an alcoholic one.
+To avoid; to shun, to shy away from.
+In an expert manner; with great skill.
+The property or state of being relevant or pertinent.
+Someone who habitually expects the worst outcome; one who looks on the dark side of things.
+A production.
+
+
+N/A
+N/A
+Don't worry. Your joke did not really discomfit me.
+N/A
+The bluebells may prognosticate an early spring this year.
+They winnowed the field to twelve.
+The instructions showed how to embed a chart from the spreadsheet within the wordprocessor document.
+The picture is of royal provenance.
+N/A
+N/A
+Since he was bitten by a dog when he was young, he has always been leery of animals.
+Now that the zipper has detached, my winter coat won't keep me very warm.
+The store provided a veritable cornucopia of modern gadgets.
+A cat can protract and retract its claws.
+Though age may creep on, and indenture the brow.
+Not every university graduate wishes to pursue academia.
+N/A
+N/A
+N/A
+N/A
+N/A
+N/A
+N/A
+N/A
+Check our BBS for the latest prods.
+
+
+N/A
+N/A
+N/A
+https://api.dictionaryapi.dev/media/pronunciations/en/psyche-1-uk.mp3
+https://api.dictionaryapi.dev/media/pronunciations/en/prognosticate-us.mp3
+N/A
+https://api.dictionaryapi.dev/media/pronunciations/en/embed-us.mp3
+N/A
+N/A
+https://api.dictionaryapi.dev/media/pronunciations/en/relegate-1-au.mp3
+N/A
+N/A
+https://api.dictionaryapi.dev/media/pronunciations/en/cornucopia-au.mp3
+N/A
+N/A
+N/A
+N/A
+N/A
+N/A
+N/A
+https://api.dictionaryapi.dev/media/pronunciations/en/eschew-au.mp3
+N/A
+N/A
+N/A
+N/A
