@@ -1,0 +1,107 @@
+# Built-in charades prompts, one per line as "Category: prompt".
+# Put your own prompts in a charades.txt next to where you run the app (same format; category optional).
+Action: Brushing your teeth
+Action: Parallel parking
+Action: Assembling IKEA furniture
+Action: Walking a very stubborn dog
+Action: Getting caught in the rain
+Action: Changing a diaper
+Action: Riding a mechanical bull
+Action: Doing the limbo
+Action: Taking a selfie
+Action: Stepping on a Lego
+Action: Opening a stuck pickle jar
+Action: Running late for a flight
+Action: Proposing marriage
+Action: Losing at rock paper scissors
+Action: Blowing up a balloon
+Action: Getting a brain freeze
+Action: Hailing a taxi
+Action: Bowling a strike
+Action: Sneaking in after curfew
+Action: Shotgunning a beer
+Action: Doing a keg stand
+Action: Calling an ex at 2am
+Action: Doing karaoke badly
+Action: Ordering at a drive-thru
+Action: Waking up with a hangover
+Movie: Titanic
+Movie: Jaws
+Movie: The Lion King
+Movie: Jurassic Park
+Movie: Home Alone
+Movie: Star Wars
+Movie: Frozen
+Movie: Finding Nemo
+Movie: Rocky
+Movie: Ghostbusters
+Movie: The Wizard of Oz
+Movie: Top Gun
+Movie: Mean Girls
+Movie: The Hangover
+Movie: Dirty Dancing
+Movie: Spider-Man
+Movie: Shrek
+Movie: Edward Scissorhands
+Movie: Forrest Gump
+Movie: Back to the Future
+Animal: Penguin
+Animal: Kangaroo
+Animal: Flamingo
+Animal: Octopus
+Animal: Sloth
+Animal: Giraffe
+Animal: Gorilla
+Animal: Crab
+Animal: Peacock
+Animal: Snake
+Animal: Chicken
+Animal: Elephant
+Animal: Squirrel
+Animal: Jellyfish
+Animal: Porcupine
+Object: Toaster
+Object: Lawn mower
+Object: Umbrella
+Object: Washing machine
+Object: Fire extinguisher
+Object: Hair dryer
+Object: Slinky
+Object: Trampoline
+Object: Vending machine
+Object: Ceiling fan
+Object: Roomba
+Object: Lava lamp
+Object: Sleeping bag
+Object: Pogo stick
+Object: Inflatable tube man
+Job: Lifeguard
+Job: Mime
+Job: Air traffic controller
+Job: Dentist
+Job: Bartender
+Job: Mall Santa
+Job: Personal trainer
+Job: Tattoo artist
+Job: Lumberjack
+Job: Orchestra conductor
+Job: Bomb squad technician
+Job: Magician
+Job: Rodeo clown
+Job: Weather reporter
+Job: Zookeeper
+Party: Beer pong
+Party: Flip cup
+Party: Walk of shame
+Party: Bachelor party
+Party: Spin the bottle
+Party: Wedding bouquet toss
+Party: Last call
+Party: Drunk texting
+Party: Pregaming
+Party: Dance-off
+Party: Chugging contest
+Party: Body shot
+Party: Designated driver
+Party: Shot of hot sauce
+Party: Mosh pit
